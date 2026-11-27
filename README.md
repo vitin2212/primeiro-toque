@@ -28,3 +28,13 @@ Visit my portfolio: https://vitin2212.github.io/
 Victor
 
 GitHub: https://github.com/vitin2212
+
+---
+
+## 📚 What I Learned
+
+- Creating structured landing pages.
+- Organizing website sections.
+- Building responsive layouts.
+- Working with HTML5 and CSS3.
+- Improving user experience through visual design.
