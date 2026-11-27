@@ -1,5 +1,9 @@
 # ⚽ Primeiro Toque
 
+## 📸 Preview
+
+![Primeiro Toque Preview](image.png)
+
 A football academy website designed to present training programs, activities and information in a modern and accessible interface.
 
 ## ✨ Features
